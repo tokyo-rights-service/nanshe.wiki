@@ -2,7 +2,7 @@
 
 Use nanshe when you need one row per store, product, date or other combination of columns. You decide which details to keep. The desktop app works locally and leaves the input file unchanged.
 
-[Website](https://nanshe.rights.tokyo/) · [Download the Windows preview](https://github.com/tokyo-rights-service/nanshe/releases/tag/v0.1.0-preview.2) · [Source code](https://github.com/tokyo-rights-service/nanshe)
+[Website](https://nanshe.rights.tokyo/) · [Download the Windows preview](https://github.com/tokyo-rights-service/nanshe/releases/tag/v0.1.0-preview.3) · [Source code](https://github.com/tokyo-rights-service/nanshe)
 
 ## Your first summary
 
@@ -14,7 +14,7 @@ Choose **File → Try sample data**. The source and result appear together. The 
 | 01 | Coffee | 96 | 384 | 12 |
 | 01 | Toast | 93 | 465 | 12 |
 
-![Source orders above the summary, with 108 records reduced to nine](https://raw.githubusercontent.com/tokyo-rights-service/nanshe/v0.1.0-preview.2/site/summary-en.png)
+![Source orders above the summary, with 108 records reduced to nine](https://raw.githubusercontent.com/tokyo-rights-service/nanshe/v0.1.0-preview.3/site/summary-en.png)
 
 In **Columns**, clear **product** and aggregate again. Store 01 now occupies one row with 288 units, revenue of 1,146 and 36 orders. Choose **Save new file**. Keep the original if you might need individual orders again.
 

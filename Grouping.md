@@ -2,7 +2,7 @@
 
 In **Columns**, each row shows a column name or number followed by sample values. Select keys under **Group key** in the order you want them to appear. The numbers beside selected columns show that order. To change the order, clear the selection and choose the columns again.
 
-![The Columns view shows sample values, ordered keys and selected metrics](https://raw.githubusercontent.com/tokyo-rights-service/nanshe/v0.1.0-preview.2/site/columns-en.png)
+![The Columns view shows sample values, ordered keys and selected metrics](https://raw.githubusercontent.com/tokyo-rights-service/nanshe/v0.1.0-preview.3/site/columns-en.png)
 
 - **One row per combination** — Select both store and product, then add Sum for units.
 - **One row per store** — Select store alone. Add Distinct count for product to see how many different products each store sold.

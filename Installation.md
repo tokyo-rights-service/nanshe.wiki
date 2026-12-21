@@ -1,16 +1,16 @@
 # Installation
 
-[Version 0.1.0-preview.2](https://github.com/tokyo-rights-service/nanshe/releases/tag/v0.1.0-preview.2) is a preview. Windows installers are unsigned and have not been tested on Windows hardware. A Mac disk image requires a build on Apple silicon. No automatic update service is included.
+[Version 0.1.0-preview.3](https://github.com/tokyo-rights-service/nanshe/releases/tag/v0.1.0-preview.3) is a preview. Windows installers are unsigned and have not been tested on Windows hardware. A Mac disk image requires a build on Apple silicon. No automatic update service is included.
 
 | Computer | Target |
 | --- | --- |
-| Windows on an Intel or AMD processor | [x64](https://github.com/tokyo-rights-service/nanshe/releases/download/v0.1.0-preview.2/nanshe-0.1.0-preview.2-windows-x64-setup.exe) |
-| Windows on an Arm processor | [ARM64](https://github.com/tokyo-rights-service/nanshe/releases/download/v0.1.0-preview.2/nanshe-0.1.0-preview.2-windows-arm64-setup.exe) |
+| Windows on an Intel or AMD processor | [x64](https://github.com/tokyo-rights-service/nanshe/releases/download/v0.1.0-preview.3/nanshe-0.1.0-preview.3-windows-x64-setup.exe) |
+| Windows on an Arm processor | [ARM64](https://github.com/tokyo-rights-service/nanshe/releases/download/v0.1.0-preview.3/nanshe-0.1.0-preview.3-windows-arm64-setup.exe) |
 | Mac with Apple silicon | arm64 |
 
 ## Windows
 
-Before running setup, compare the installer with its matching SHA-256 file. For example, run `Get-FileHash .\nanshe-0.1.0-preview.2-windows-x64-setup.exe` in PowerShell. A checksum detects changes to a file. It does not establish the publisher's identity. Leave operating system protections enabled.
+Before running setup, compare the installer with its matching SHA-256 file. For example, run `Get-FileHash .\nanshe-0.1.0-preview.3-windows-x64-setup.exe` in PowerShell. A checksum detects changes to a file. It does not establish the publisher's identity. Leave operating system protections enabled.
 
 Setup installs for the current account under `%LOCALAPPDATA%\Programs\nanshe` and adds a Start menu shortcut. Close the app before upgrading or uninstalling. Remove it through Installed apps in Windows Settings.
 

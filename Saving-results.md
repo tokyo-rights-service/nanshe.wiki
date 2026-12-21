@@ -4,7 +4,7 @@ Choose **CSV** or **TSV** under **Output**, then select **Aggregate** or press *
 
 **Split** opens after aggregation. It shows the source above the summary. Drag the divider to adjust the height of each pane. Select **Back to columns** to review the settings.
 
-![Before and After tables separated by a draggable divider](https://raw.githubusercontent.com/tokyo-rights-service/nanshe/v0.1.0-preview.2/site/summary-en.png)
+![Before and After tables separated by a draggable divider](https://raw.githubusercontent.com/tokyo-rights-service/nanshe/v0.1.0-preview.3/site/summary-en.png)
 
 The status bar shows source and result data records, bytes including headers, and percentage change in bytes. The progress counter and the row and byte totals use thousands separators, for example `12,345 → 1,234` rows. This display formatting does not add commas to exported fields. A negative percentage means a smaller file. For example, changing 2,804 bytes to 215 saves 2,589 bytes, about 92.3%. The preview is limited to the first 200 records in each table. The saved file contains all output records.
 
