@@ -4,6 +4,7 @@
 - [[Opening files|Opening-files]]
 - [[Folders and shortcuts|Folders-and-shortcuts]]
 - [[Grouping|Grouping]]
+- [[Saved patterns|Patterns]]
 - [[Metrics|Metrics]]
 - [[Saving results|Saving-results]]
 - [[FAQ|FAQ]]

@@ -1,5 +1,9 @@
 # Frequently asked questions
 
+### Why didn’t my pattern load?
+
+Open **Saved patterns** and check that the file has the same columns, including unused ones. Check spelling, case, spaces and the header setting. Blank or duplicate names must appear in their original order. Only one pattern per layout applies automatically. You can still select a compatible manual [[pattern|Patterns]].
+
 ### Why is the output larger?
 
 A transaction ID or timestamp may give every row its own group. Remove keys you do not need. Long joins, many metrics or conversion to UTF-8 can also increase bytes. Compare the size before saving.

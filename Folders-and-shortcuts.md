@@ -2,7 +2,9 @@
 
 ## Browse files
 
-Drag a folder into the window or choose **File → Add folder**. Add more than one folder to work across locations. Expand a directory to list its subfolders and CSV or TSV files. nanshe skips symbolic links and Windows reparse points in the tree.
+Drag a folder into the window or choose **File → Add folder**. Add more than one folder to work across locations. Expand a directory to list its subfolders and all regular files. nanshe skips symbolic links and Windows reparse points in the tree.
+
+Open CSV, TSV, TXT and extensionless tables directly from **Folders**. Selecting an unsupported file displays a message and keeps your active table intact. For delimited text saved with another extension, choose [[File → Open from all files|Opening-files]].
 
 - Type part of a filename in **Filter**. The filter checks files in expanded folders, ignoring case. Directories stay visible so you can expand them.
 - Click a file to open it. From the filter, press **↓** to select the first matching file or **↑** for the last one. Use the arrow keys to move and **Enter** to open the selection. Selecting an open file returns to its tab.
@@ -12,7 +14,7 @@ Drag a folder into the window or choose **File → Add folder**. Add more than o
 
 Drag the **right edge of Folders** to adjust the width. The handle changes color when you point at it. The normal range is 168–416 logical pixels. Making the window narrower can temporarily limit the width. Widen it again to restore the previous value. The chosen width survives restart. Folder paths and open tabs are session-only.
 
-The folder view and aggregation panel have separate controls. Hide either to give wide tables more space. After aggregation, use **Source**, **Split** or **Summary** to choose which tables to display.
+The lower section of the folder view lists [[saved patterns|Patterns]]. Use **Columns** to configure the table. After aggregation, use **Source**, **Split** or **Summary** to choose which tables to display.
 
 ## Commands
 
@@ -25,8 +27,8 @@ Use Command instead of Ctrl on a Mac.
 | Ctrl+O | Open files |
 | Ctrl+Shift+O | Add folder |
 | Ctrl+B | Toggle Folders |
-| Ctrl+Shift+B | Toggle the aggregation panel |
-| Ctrl+F | Find a column under Group by |
+| Ctrl+Shift+B | Return to Columns |
+| Ctrl+F | Find a column in Columns |
 | Ctrl+R | Reload the source and discard its result |
 | Ctrl+Z / Ctrl+Shift+Z | Undo or redo a change to the aggregation plan outside text inputs |
 | Ctrl+Enter | Aggregate all records |
